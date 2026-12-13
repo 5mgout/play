@@ -19,10 +19,13 @@ DOMAIN,wufrqqox.younoyes.com
 
 #Panda
 DOMAIN,ct.pdtvs.com
+DOMAIN,ct.d.pdtvs.com
 DOMAIN,cu.pdtvs.com
+DOMAIN,cu.d.pdtvs.com
 DOMAIN,cm.pdtvs.com
+DOMAIN,cm.d.pdtvs.com
 DOMAIN,cmv6.pdtvs.com
-DOMAIN,d.pdtvs.com
+DOMAIN,cmv6.d.pdtvs.com
 
 #MDL
 DOMAIN-KEYWORD,saodu
